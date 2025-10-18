@@ -1,0 +1,9 @@
+com\example\service\PerformanceTestService.class
+com\example\service\DataInitService.class
+com\example\model\Categorie.class
+com\example\Main.class
+com\example\model\Order.class
+com\example\App.class
+com\example\model\Auteur.class
+com\example\model\User.class
+com\example\model\Livre.class
