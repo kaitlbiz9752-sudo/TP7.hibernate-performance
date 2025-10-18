@@ -1,0 +1,10 @@
+<img width="645" height="906" alt="TP7 arborescence" src="https://github.com/user-attachments/assets/5dbfe09d-3e21-45bc-9489-dcb523fc4986" />
+<img width="801" height="1011" alt="tp7 1" src="https://github.com/user-attachments/assets/b8f228ef-c227-4ded-9714-877b3bd7131a" />
+<img width="845" height="1023" alt="TP7 2" src="https://github.com/user-attachments/assets/6cb815a3-86fc-43d2-8dad-bbec377776f9" />
+<img width="635" height="1012" alt="TP7 3" src="https://github.com/user-attachments/assets/f314e32d-4055-4e16-bc21-779faee75cba" />
+<img width="727" height="1005" alt="TP7 4" src="https://github.com/user-attachments/assets/754adf43-8fce-48b9-a4df-2df9912d526d" />
+<img width="822" height="1007" alt="TP7 5" src="https://github.com/user-attachments/assets/142338ff-cf6f-43f4-a158-db3a366462d0" />
+<img width="678" height="987" alt="TP7 arborescence2" src="https://github.com/user-attachments/assets/6ba16fc7-4d5d-4084-bf7e-bd5aeacefe7a" />
+<img width="773" height="1020" alt="TP7 6" src="https://github.com/user-attachments/assets/b7793337-3c6a-4125-9028-7c70f0ab806b" />
+<img width="892" height="1012" alt="TP7 7" src="https://github.com/user-attachments/assets/920e76cc-7174-4b2b-aae0-09e35d294c3a" />
+<img width="963" height="988" alt="TP7 8" src="https://github.com/user-attachments/assets/36e032ac-8c43-4679-b426-60db63886e65" />
